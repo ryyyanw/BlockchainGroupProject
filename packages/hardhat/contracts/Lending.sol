@@ -1,4 +1,5 @@
 // SPDX-License-Identifier: UNLICENSED
+// All codes in this file is assisted by AI. 
 pragma solidity ^0.8.20;
 
 import "@openzeppelin/contracts/access/Ownable.sol";
