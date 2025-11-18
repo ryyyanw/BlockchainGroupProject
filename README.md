@@ -137,13 +137,24 @@ rewardInEth = (rewardInCorn * 1 ether) / price            // Convert to ETH
 rewardInEth = min(rewardInEth, userCollateral)            // Cap at available collateral
 ```
 
-## 🎯 Optional Side Quests
+## Market Simulator
+After deploying contracts, you can run automated market simulation with bot accounts:
 
-### Side Quest 1: Flash Loans
-Implement flash loan functionality allowing users to borrow CORN without collateral, as long as it's repaid in the same transaction.
+```bash
+# In a new terminal (after yarn chain and yarn deploy are running)
+yarn simulate
+```
 
-### Side Quest 2: Leverage Contract
-Create a contract that automatically leverages positions by iteratively borrowing, swapping, and depositing.
+This will:
+- Create 5 simulated accounts that interact with your lending platform
+- Automatically move prices up and down
+- Randomly borrow CORN and add collateral
+- Automatically liquidate unsafe positions
+- Keep accounts funded automatically
+
+Watch the simulation in real-time on the Dashboard page at http://localhost:3000/dashboard
+
+> **Tip:** You can customize the simulation behavior by editing `packages/hardhat/scripts/marketSimulator.ts`
 
 ## 📁 Project Structure
 
