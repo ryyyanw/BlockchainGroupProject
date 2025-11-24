@@ -2,7 +2,7 @@
 
 Build a lending and borrowing platform on Ethereum. Users deposit ETH as collateral and can borrow CORN tokens. The protocol maintains a 120% collateralization ratio and includes a liquidation mechanism.
 
-![Hero Image](https://raw.githubusercontent.com/scaffold-eth/se-2-challenges/challenge-over-collateralized-lending/extension/packages/nextjs/public/hero.png)
+![ScreenShot_2025-11-24_225538_314.png](https://youke1.picui.cn/s1/2025/11/24/692471ea66c8c.png)
 
 ## 📋 Overview
 
