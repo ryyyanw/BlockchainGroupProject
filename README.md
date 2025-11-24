@@ -18,8 +18,6 @@ The Lending contract allows users to:
 - 10% liquidation reward for liquidators
 - Price oracle via DEX contract
 
-## 🚀 Quick Start
-
 ### Prerequisites
 - Node.js (>= v20.18.3)
 - Yarn
@@ -46,15 +44,14 @@ yarn start
 
 > **Note:** Restart `yarn chain` and run `yarn deploy --reset` after contract changes.
 
-## 📚 Challenge Checkpoints
 
-### Checkpoint 0: Environment Setup
+### Environment Setup
 - Install dependencies
 - Start local network
 - Deploy contracts
 - Launch frontend
 
-### Checkpoint 1: Contract Overview
+### Contract Overview
 Review the `Lending.sol` contract structure:
 - **Corn**: ERC20 token that can be borrowed
 - **CornDEX**: DEX used for swapping and price oracle
@@ -63,7 +60,7 @@ Review the `Lending.sol` contract structure:
 
 **File:** `packages/hardhat/contracts/Lending.sol`
 
-### Checkpoint 2: Add/Remove Collateral
+### Add/Remove Collateral
 
 **`addCollateral()`**
 - Revert if `msg.value == 0`
@@ -78,7 +75,7 @@ Review the `Lending.sol` contract structure:
 - Transfer ETH to user
 - Emit `CollateralWithdrawn` event
 
-### Checkpoint 3: Helper Methods
+### Helper Methods
 
 **`calculateCollateralValue(address user)`**
 - Returns user's ETH collateral value in CORN
@@ -99,7 +96,7 @@ Review the `Lending.sol` contract structure:
 - Uses `isLiquidatable(user)` to check position safety
 - Used to protect against unsafe operations
 
-### Checkpoint 4: Borrowing & Repaying
+### Borrowing & Repaying
 
 **`borrowCorn(uint256 borrowAmount)`**
 - Revert if `borrowAmount == 0`
@@ -116,7 +113,7 @@ Review the `Lending.sol` contract structure:
 - Update `s_userBorrowed[msg.sender] -= repayAmount`
 - Emit `AssetRepaid` event
 
-### Checkpoint 5: Liquidation
+### Liquidation
 
 **`liquidate(address user)`**
 - Revert if position not liquidatable
